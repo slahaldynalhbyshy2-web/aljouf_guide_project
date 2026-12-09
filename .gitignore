@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+qr_codes/*.png
+.DS_Store
